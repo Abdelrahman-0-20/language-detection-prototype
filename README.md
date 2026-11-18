@@ -1,5 +1,7 @@
 # Language Detection Prototype
 
+**Live app:** https://language-detection-prototype-kqpsccpgfnb2mbqwsmy6tu.streamlit.app/
+
 A lightweight Streamlit application that detects the language of any given text input. Built with simplicity and accuracy in mind, it uses the `langdetect` library to identify over 50 languages and returns both the language name and its ISO code.
 
 ## Overview
